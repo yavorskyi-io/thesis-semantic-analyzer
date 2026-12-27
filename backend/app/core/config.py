@@ -18,6 +18,10 @@ class Settings(BaseSettings):
     jwt_algorithm: str = "HS256"
     jwt_expire_minutes: int = 480
 
+    default_admin_email: str = "admin@pnu.edu.ua"
+    default_admin_name: str = "Department Administrator"
+    default_admin_password: str = "admin12345"
+
     embedding_model_name: str = "intfloat/multilingual-e5-base"
     embedding_dimension: int = 768
 
